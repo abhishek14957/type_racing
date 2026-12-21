@@ -1,0 +1,16 @@
+config:
+  target: "http://localhost:5000"
+  engine: socketio
+  phases:
+    - duration: 30
+      arrivalRate: 7
+      maxVusers: 50
+scenarios:
+  - name: 50 simulated racers
+    engine: socketio
+    flow:
+      - emit:
+          channel: "room:quick"
+          data:
+            mode: "QUOTE"
+      - think: 2
