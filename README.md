@@ -1,18 +1,11 @@
 # TypeRace — Multiplayer Typing Arena
 
-PS 03 | Team TypeRace
-
-## Team
-
-| Name | Roll No. | GitHub | Primary responsibility |
-|------|----------|--------|------------------------|
-| Add names | Add numbers | Add URLs | Auth, realtime, scoring, frontend |
 
 ## Live Links
 
 - Frontend: local setup
 - Backend: local setup
-- Demo video: add before submission
+
 
 ## Tech Stack
 
